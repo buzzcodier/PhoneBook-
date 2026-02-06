@@ -1,17 +1,47 @@
-# React + Vite
+# PhoneBook React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React-based PhoneBook application that allows users to add and display contacts dynamically.  
+This project demonstrates core React concepts such as state management, controlled inputs, and list rendering.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Purpose of the App
 
-## React Compiler
+The purpose of this app is to practice and demonstrate:
+- React functional components
+- useState hook
+- Controlled form inputs
+- Rendering dynamic lists
+- Basic UI styling with CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Major Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# PhoneBook-
+- Add new contacts using an input field
+- Prevent empty contact submissions
+- Display contacts in a clean list
+- Responsive and simple UI
+
+---
+
+## 🛠️ Technologies & Dependencies
+
+- **React**
+- **JavaScript (ES6+)**
+- **CSS**
+- **Vite** (for development and build tooling)
+
+Main dependency:
+- react
+- react-dom
+
+---
+
+## 📦 Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com//phonebook-react.git
+cd phonebook-react
