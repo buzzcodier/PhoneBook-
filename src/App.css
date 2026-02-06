@@ -1,0 +1,75 @@
+body {
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 24px;
+  width: 320px;
+
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+
+  outline: none;
+}
+
+.input:focus {
+  border-color: olive;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 8px;
+  border: none;
+  background-color: olive;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #6b7d1f;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+li {
+  padding: 10px 12px;
+  border-radius: 8px;
+
+  background-color: #f0f2f5;
+  color: #333;
+  border: 1px solid #ddd;
+
+  font-size: 14px;
+}
